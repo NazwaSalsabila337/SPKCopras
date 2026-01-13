@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <EditText
+            android:id="@+id/etNama"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nama Alternatif"
+            android:minHeight="48dp" />
+
+        <EditText
+            android:id="@+id/etK1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Kriteria 1"
+            android:inputType="numberDecimal"
+            android:minHeight="48dp" />
+
+        <EditText
+            android:id="@+id/etK2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Kriteria 2"
+            android:inputType="numberDecimal"
+            android:minHeight="48dp" />
+
+        <EditText
+            android:id="@+id/etK3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Kriteria 3"
+            android:inputType="numberDecimal"
+            android:minHeight="48dp" />
+
+        <EditText
+            android:id="@+id/etK4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Kriteria 4"
+            android:inputType="numberDecimal"
+            android:minHeight="48dp" />
+
+        <EditText
+            android:id="@+id/etK5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Kriteria 5"
+            android:minHeight="48dp" />
+
+        <EditText
+            android:id="@+id/etK6"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Kriteria 6"
+            android:inputType="numberDecimal"
+            android:minHeight="48dp" />
+
+        <EditText
+            android:id="@+id/etK7"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Kriteria 7"
+            android:inputType="numberDecimal"
+            android:minHeight="48dp" />
+
+        <EditText
+            android:id="@+id/etK8"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Kriteria 8"
+            android:inputType="numberDecimal"
+            android:minHeight="48dp" />
+
+        <Button android:id="@+id/btnSimpan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Simpan"
+            android:layout_marginTop="16dp"/>
+    </LinearLayout>
+</ScrollView>
